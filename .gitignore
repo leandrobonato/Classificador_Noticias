@@ -216,3 +216,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Dados gerados (regeneráveis via `python -m src.train`)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*.csv
+
+# Cache local do scikit-learn (dataset baixado fica em ~/scikit_learn_data, fora do repo)
+scikit_learn_data/
+
+# Claude Code
+.claude/
